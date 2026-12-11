@@ -36,5 +36,4 @@ ML techniques can be used for the early detection of breast cancer signs in mamm
 
 5. Coursera Supervised Machine Learning course by Andrew Ng (University of Michigan)
 
-**Sample project GitHub repo [link](https://github.com/mahiiC/Breast_cancer_prediction)**
 
